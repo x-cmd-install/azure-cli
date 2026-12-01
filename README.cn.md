@@ -41,40 +41,40 @@ x install azure-cli
 
 ## 发布
 
-- **最新版本**: `azure-cli-2.93.0` (2026-11-15)
-- **最近提交**: 2026-11-30
+- **最新版本**: `azure-cli-2.94.0` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 4,674 · **Fork**: 3,537 · **开放 issue**: 18,699 · **贡献者**: 4,107
+- **Star**: 4,674 · **Fork**: 3,538 · **开放 issue**: 18,700 · **贡献者**: 4,110
 
 ## 累计统计
 
-- **发布数**: 212 · **已合并 PR**: 12592 · **开放 PR**: 433 · **已关闭 issue**: 15245 · **开放 issue**: 3454 · **提交数**: 14041
+- **发布数**: 213 · **已合并 PR**: 12593 · **开放 PR**: 436 · **已关闭 issue**: 15246 · **开放 issue**: 3454 · **提交数**: 14042
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 89 | 38 | 15 | 30 | 157 |
-| last60d | 2026-10-01 | 3 | 167 | 60 | 39 | 49 | 306 |
-| 90d | 2026-09-01 | 4 | 231 | 83 | 54 | 70 | 390 |
-| last180d | 2026-06-03 | 7 | 429 | 139 | 136 | 137 | 649 |
-| 360d | 2025-12-05 | 14 | 850 | 204 | 282 | 280 | 1100 |
-| last720d | 2024-12-10 | 29 | 1707 | 268 | 753 | 691 | 1708 |
+| 30d | 2026-11-01 | 3 | 90 | 41 | 15 | 31 | 159 |
+| last60d | 2026-10-02 | 4 | 166 | 62 | 39 | 49 | 308 |
+| 90d | 2026-09-02 | 4 | 227 | 86 | 54 | 67 | 392 |
+| last180d | 2026-06-04 | 8 | 425 | 141 | 136 | 136 | 651 |
+| 360d | 2025-12-06 | 15 | 850 | 207 | 283 | 279 | 1102 |
+| last720d | 2024-12-11 | 30 | 1708 | 271 | 754 | 690 | 1706 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [azure-cli-2.93.0-linux-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-linux-arm64.tar.gz) | 40.6 MiB | `native/linux/arm64` |
-| [azure-cli-2.93.0-linux-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-linux-x86_64.tar.gz) | 41.1 MiB | `native/linux/x64` |
-| [azure-cli-2.93.0-macos-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-macos-arm64.tar.gz) | 45.0 MiB | `native/darwin/arm64` |
-| [azure-cli-2.93.0-macos-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-macos-x86_64.tar.gz) | 45.3 MiB | `native/darwin/x64` |
-| [azure-cli-2.93.0-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-x64.msi) | 67.7 MiB | `other` |
-| [azure-cli-2.93.0-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0-x64.zip) | 88.6 MiB | `other` |
-| [azure-cli-2.93.0.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.93.0/azure-cli-2.93.0.msi) | 65.3 MiB | `other` |
+| [azure-cli-2.94.0-linux-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-linux-arm64.tar.gz) | 40.6 MiB | `native/linux/arm64` |
+| [azure-cli-2.94.0-linux-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-linux-x86_64.tar.gz) | 41.2 MiB | `native/linux/x64` |
+| [azure-cli-2.94.0-macos-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-arm64.tar.gz) | 45.1 MiB | `native/darwin/arm64` |
+| [azure-cli-2.94.0-macos-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-x86_64.tar.gz) | 45.4 MiB | `native/darwin/x64` |
+| [azure-cli-2.94.0-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-x64.msi) | 67.8 MiB | `other` |
+| [azure-cli-2.94.0-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-x64.zip) | 88.6 MiB | `other` |
+| [azure-cli-2.94.0.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0.msi) | 65.4 MiB | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ azure-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:10:43Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T19:21:59Z._
