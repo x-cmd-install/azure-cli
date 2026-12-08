@@ -14,13 +14,13 @@ x install azure-cli
 
 ## 代码洞察
 
-合计: **14,170,688** 行代码（覆盖前 5 种语言、共 **9208** 个文件）。
+合计: **14,171,373** 行代码（覆盖前 5 种语言、共 **9222** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Yaml | 11,658,083 | 300 | 291 | 3264 |
-| Python | 2,481,592 | 72,481 | 384,142 | 5653 |
-| Json | 16,556 | 0 | 46 | 278 |
+| Yaml | 11,656,654 | 300 | 291 | 3270 |
+| Python | 2,483,696 | 72,617 | 384,515 | 5660 |
+| Json | 16,566 | 0 | 46 | 279 |
 | ReStructuredText | 9,228 | 0 | 4,329 | 12 |
 | Graphql | 973 | 79 | 90 | 1 |
 
@@ -41,40 +41,39 @@ x install azure-cli
 
 ## 发布
 
-- **最新版本**: `azure-cli-2.94.0` (2026-11-30)
-- **最近提交**: 2026-12-01
-- **Release 含资产**: 7 个
+- **最新版本**: `azure-cli-2.94.1` (2026-12-07)
+- **最近提交**: 2026-12-08
+- **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 4,675 · **Fork**: 3,540 · **开放 issue**: 18,703 · **贡献者**: 4,119
+- **Star**: 4,676 · **Fork**: 3,541 · **开放 issue**: 18,710 · **贡献者**: 4,134
 
 ## 累计统计
 
-- **发布数**: 213 · **已合并 PR**: 12598 · **开放 PR**: 436 · **已关闭 issue**: 15248 · **开放 issue**: 3455 · **提交数**: 14045
+- **发布数**: 214 · **已合并 PR**: 12614 · **开放 PR**: 429 · **已关闭 issue**: 15253 · **开放 issue**: 3457 · **提交数**: 14061
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 56 | 41 | 10 | 27 | 85 |
-| last60d | 2026-10-07 | 3 | 160 | 67 | 37 | 48 | 286 |
-| 90d | 2026-09-07 | 4 | 224 | 93 | 53 | 65 | 375 |
-| last180d | 2026-06-09 | 8 | 422 | 139 | 134 | 131 | 631 |
-| 360d | 2025-12-11 | 15 | 847 | 206 | 282 | 275 | 1097 |
-| last720d | 2024-12-16 | 30 | 1706 | 271 | 747 | 688 | 1696 |
+| 30d | 2026-11-08 | 3 | 70 | 34 | 12 | 32 | 114 |
+| last60d | 2026-10-09 | 4 | 161 | 60 | 36 | 48 | 315 |
+| 90d | 2026-09-09 | 5 | 235 | 82 | 56 | 68 | 404 |
+| last180d | 2026-06-11 | 9 | 429 | 131 | 136 | 131 | 660 |
+| 360d | 2025-12-13 | 16 | 861 | 199 | 286 | 276 | 1126 |
+| last720d | 2024-12-18 | 31 | 1713 | 264 | 749 | 688 | 1707 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [azure-cli-2.94.0-linux-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-linux-arm64.tar.gz) | 40.6 MiB | `native/linux/arm64` |
-| [azure-cli-2.94.0-linux-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-linux-x86_64.tar.gz) | 41.2 MiB | `native/linux/x64` |
-| [azure-cli-2.94.0-macos-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-arm64.tar.gz) | 45.1 MiB | `native/darwin/arm64` |
-| [azure-cli-2.94.0-macos-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-macos-x86_64.tar.gz) | 45.4 MiB | `native/darwin/x64` |
-| [azure-cli-2.94.0-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-x64.msi) | 67.8 MiB | `other` |
-| [azure-cli-2.94.0-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0-x64.zip) | 88.6 MiB | `other` |
-| [azure-cli-2.94.0.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.0/azure-cli-2.94.0.msi) | 65.4 MiB | `other` |
+| [azure-cli-2.94.1-linux-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-linux-arm64.tar.gz) | 40.7 MiB | `native/linux/arm64` |
+| [azure-cli-2.94.1-linux-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-linux-x86_64.tar.gz) | 41.2 MiB | `native/linux/x64` |
+| [azure-cli-2.94.1-macos-arm64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-arm64.tar.gz) | 41.1 MiB | `native/darwin/arm64` |
+| [azure-cli-2.94.1-macos-x86_64.tar.gz](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-x86_64.tar.gz) | 39.7 MiB | `native/darwin/x64` |
+| [azure-cli-2.94.1-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.msi) | 67.9 MiB | `other` |
+| [azure-cli-2.94.1-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.zip) | 88.7 MiB | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +84,4 @@ azure-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T09:14:16Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T13:21:45Z._
