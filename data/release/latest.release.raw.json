@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 42628537,
       "digest": "sha256:fc644ddb7a5539c710985d4beb22942b9acfab866799107ab41db6935ffb2fb2",
-      "download_count": 87,
+      "download_count": 122,
       "created_at": "2026-12-07T22:59:57Z",
       "updated_at": "2026-12-07T22:59:59Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-linux-arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 43192944,
       "digest": "sha256:f3b8624cf39ad26ce85d5c80a34d791992af42431878145caee1de6fb08fa933",
-      "download_count": 599,
+      "download_count": 872,
       "created_at": "2026-12-07T23:00:00Z",
       "updated_at": "2026-12-07T23:00:01Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-linux-x86_64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 43120567,
       "digest": "sha256:e2cdfe5e6bad8d9bfdd801e80d54c33e4e56d53c9412b9ffc139b6ac6cf0051f",
-      "download_count": 13447,
+      "download_count": 22241,
       "created_at": "2026-12-07T22:59:52Z",
       "updated_at": "2026-12-07T22:59:54Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-arm64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 41619363,
       "digest": "sha256:456420ec5b18c4ebb2b39d29d62623f5653f94f49ecda797223e0ea5f999ffef",
-      "download_count": 1319,
+      "download_count": 2080,
       "created_at": "2026-12-07T22:59:55Z",
       "updated_at": "2026-12-07T22:59:57Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-macos-x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 71163904,
       "digest": "sha256:ec52ea7f2b1ffdb0a5b176ef5ac4ec0a3274e84e0285b2df0fedfcbbd56d53a6",
-      "download_count": 291,
+      "download_count": 479,
       "created_at": "2026-12-07T22:59:46Z",
       "updated_at": "2026-12-07T22:59:49Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.msi"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 92962713,
       "digest": "sha256:105baec398c3d4026aefca78642d9023d2cd9973c1735986f729131742bddf62",
-      "download_count": 755,
+      "download_count": 1067,
       "created_at": "2026-12-07T22:59:49Z",
       "updated_at": "2026-12-07T22:59:52Z",
       "browser_download_url": "https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.zip"
