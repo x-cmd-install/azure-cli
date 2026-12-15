@@ -14,13 +14,13 @@ x install azure-cli
 
 ## Code insight
 
-Total: **14,181,262** lines of code across **9237** files in the top 5 languages.
+Total: **14,190,484** lines of code across **9240** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 11,661,803 | 300 | 291 | 3272 |
-| Python | 2,488,254 | 72,744 | 385,122 | 5670 |
-| Json | 16,729 | 0 | 46 | 282 |
+| Yaml | 11,664,176 | 300 | 291 | 3273 |
+| Python | 2,487,677 | 72,565 | 384,699 | 5670 |
+| Json | 24,156 | 0 | 46 | 284 |
 | ReStructuredText | 9,238 | 0 | 4,333 | 12 |
 | Graphql | 973 | 79 | 90 | 1 |
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `azure-cli-2.94.1` (2026-12-07)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-15
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 4,678 · **Forks**: 3,544 · **Open issues**: 18,712 · **Contributors**: 4,146
+- **Stars**: 4,679 · **Forks**: 3,545 · **Open issues**: 18,714 · **Contributors**: 4,153
 
 ## Totals (cumulative)
 
-- **Releases**: 214 · **Merged PRs**: 12628 · **Open PRs**: 439 · **Closed issues**: 15262 · **Open issues**: 3450 · **Commits**: 14078
+- **Releases**: 214 · **Merged PRs**: 12633 · **Open PRs**: 441 · **Closed issues**: 15264 · **Open issues**: 3450 · **Commits**: 14083
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 3 | 59 | 44 | 8 | 27 | 93 |
-| last60d | 2026-10-15 | 4 | 169 | 71 | 31 | 48 | 313 |
-| 90d | 2026-09-15 | 5 | 239 | 86 | 52 | 65 | 408 |
-| last180d | 2026-06-17 | 9 | 433 | 136 | 128 | 126 | 670 |
-| 360d | 2025-12-19 | 15 | 860 | 208 | 283 | 270 | 1138 |
-| last720d | 2024-12-24 | 31 | 1712 | 273 | 742 | 682 | 1718 |
+| 30d | 2026-11-15 | 3 | 64 | 46 | 10 | 27 | 101 |
+| last60d | 2026-10-16 | 4 | 168 | 73 | 32 | 48 | 321 |
+| 90d | 2026-09-16 | 5 | 242 | 86 | 53 | 65 | 416 |
+| last180d | 2026-06-18 | 9 | 436 | 138 | 130 | 126 | 678 |
+| 360d | 2025-12-20 | 15 | 865 | 210 | 285 | 270 | 1146 |
+| last720d | 2024-12-25 | 31 | 1715 | 275 | 743 | 682 | 1721 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for azure-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:36:03Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:58:59Z._
