@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,683 · **Forks**: 3,551 · **Open issues**: 18,720 · **Contributors**: 4,153
+- **Stars**: 4,684 · **Forks**: 3,552 · **Open issues**: 18,720 · **Contributors**: 4,155
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 54 | 47 | 12 | 14 | 103 |
-| last60d | 2026-10-25 | 4 | 171 | 77 | 35 | 43 | 319 |
-| 90d | 2026-09-25 | 5 | 242 | 92 | 58 | 57 | 424 |
-| last180d | 2026-06-27 | 9 | 441 | 142 | 134 | 123 | 680 |
-| 360d | 2025-12-29 | 15 | 883 | 219 | 292 | 258 | 1179 |
-| last720d | 2025-01-03 | 31 | 1726 | 285 | 743 | 672 | 1734 |
+| 30d | 2026-11-25 | 2 | 54 | 47 | 12 | 13 | 103 |
+| last60d | 2026-10-26 | 4 | 168 | 76 | 34 | 43 | 319 |
+| 90d | 2026-09-26 | 5 | 242 | 92 | 58 | 57 | 424 |
+| last180d | 2026-06-28 | 9 | 441 | 142 | 134 | 123 | 680 |
+| 360d | 2025-12-30 | 15 | 882 | 219 | 291 | 258 | 1179 |
+| last720d | 2025-01-04 | 31 | 1726 | 285 | 743 | 672 | 1728 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for azure-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:19:34Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:09:41Z._
