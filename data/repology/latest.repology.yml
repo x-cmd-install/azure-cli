@@ -1,21 +1,45 @@
-- repo: devuan_4_0
-  subrepo: chimaera/main
+- repo: chromebrew
+  srcname: py3_azure_cli
+  visiblename: py3_azure_cli
+  version: 2.94.1
+  origversion: null
+  status: newest
+  summary: Next generation multi-platform command line experience for Azure.
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
   srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
+  binname: azure-cli
   visiblename: azure-cli
-  version: 2.18.0
-  origversion: 2.18.0-2
+  version: 2.90.0
+  origversion: 2.90.0-1
   status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
+  summary: Command-line tools for Microsoft Azure
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: azure-cli
+  binname: azure-cli
+  visiblename: azure-cli
+  version: 2.90.0
+  origversion: 2.90.0-1
+  status: outdated
+  summary: Command-line tools for Microsoft Azure
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: azure-cli
+  binname: azure-cli
+  visiblename: azure-cli
+  version: 2.90.0
+  origversion: 2.90.0-1
+  status: outdated
+  summary: Command-line tools for Microsoft Azure
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: azure-cli
@@ -41,19 +65,10 @@
 - repo: chocolatey
   binname: azure-cli
   visiblename: Azure CLI
-  version: 2.93.0
+  version: 2.94.0
   origversion: null
-  status: newest
+  status: outdated
   summary: The Azure command-line interface (Azure CLI) is a set of commands used to create and manage Azure resources.
-- repo: chromebrew
-  srcname: py3_azure_cli
-  visiblename: py3_azure_cli
-  version: 2.93.0
-  origversion: null
-  status: newest
-  summary: Next generation multi-platform command line experience for Azure.
-  licenses:
-    - MIT
 - repo: debian_11
   subrepo: bullseye/main
   srcname: azure-cli
@@ -162,6 +177,24 @@
     - bluca@debian.org
   categories:
     - python
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: azure-cli
+  binnames:
+    - azure-cli
+    - python3-azure-cli
+    - python3-azure-cli-core
+    - python3-azure-cli-telemetry
+    - python3-azure-cli-testsdk
+  visiblename: azure-cli
+  version: 2.18.0
+  origversion: 2.18.0-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
 - repo: devuan_unstable
   subrepo: unstable/main
   srcname: azure-cli
@@ -190,40 +223,6 @@
   visiblename: azure-cli
   version: 2.52.0
   origversion: 2.52.0-6.el9
-  status: outdated
-  summary: Microsoft Azure Command-Line Tools
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
-  visiblename: azure-cli
-  version: 2.52.0
-  origversion: 2.52.0-1.fc39
-  status: legacy
-  summary: Microsoft Azure Command-Line Tools
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: updates
-  srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
-  visiblename: azure-cli
-  version: 2.56.0
-  origversion: 2.56.0-1.fc39
   status: outdated
   summary: Microsoft Azure Command-Line Tools
   licenses:
@@ -299,23 +298,6 @@
   categories:
     - Unspecified
 - repo: fedora_43
-  subrepo: release
-  srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
-  visiblename: azure-cli
-  version: 2.74.0
-  origversion: 2.74.0-6.fc43
-  status: legacy
-  summary: Microsoft Azure Command-Line Tools
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_43
   subrepo: updates
   srcname: azure-cli
   binnames:
@@ -327,6 +309,23 @@
   version: 2.81.0
   origversion: 2.81.0-2.fc43
   status: outdated
+  summary: Microsoft Azure Command-Line Tools
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: azure-cli
+  binnames:
+    - azure-cli
+    - python3-azure-cli-core
+    - python3-azure-cli-telemetry
+    - python3-azure-cli-testsdk
+  visiblename: azure-cli
+  version: 2.74.0
+  origversion: 2.74.0-6.fc43
+  status: legacy
   summary: Microsoft Azure Command-Line Tools
   licenses:
     - MIT
@@ -350,6 +349,23 @@
   categories:
     - Unspecified
 - repo: fedora_45
+  subrepo: updates
+  srcname: azure-cli
+  binnames:
+    - azure-cli
+    - python3-azure-cli-core
+    - python3-azure-cli-telemetry
+    - python3-azure-cli-testsdk
+  visiblename: azure-cli
+  version: 2.94.0
+  origversion: 2.94.0-6.fc45
+  status: outdated
+  summary: Microsoft Azure Command-Line Tools
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_45
   subrepo: release
   srcname: azure-cli
   binnames:
@@ -360,7 +376,7 @@
   visiblename: azure-cli
   version: 2.88.0
   origversion: 2.88.0-2.fc45
-  status: outdated
+  status: legacy
   summary: Microsoft Azure Command-Line Tools
   licenses:
     - MIT
@@ -375,8 +391,8 @@
     - python3-azure-cli-telemetry
     - python3-azure-cli-testsdk
   visiblename: azure-cli
-  version: 2.88.0
-  origversion: 2.88.0-3.fc46
+  version: 2.94.0
+  origversion: 2.94.0-4.fc46
   status: outdated
   summary: Microsoft Azure Command-Line Tools
   licenses:
@@ -387,7 +403,7 @@
   srcname: sysutils/py-azure-cli
   binname: py312-azure-cli
   visiblename: sysutils/py-azure-cli
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   summary: Microsoft Azure Command-Line Tools
@@ -398,7 +414,7 @@
 - repo: homebrew_casks
   srcname: azure-cli
   visiblename: Azure CLI
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   summary: Microsoft Azure CLI 2.0
@@ -424,7 +440,7 @@
   srcname: sysutils/azure-cli
   binname: azure-cli
   visiblename: azure-cli
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   summary: Microsoft Azure command-line tool
@@ -435,39 +451,6 @@
     - MIT
   categories:
     - sysutils
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: azure-cli
-  binname: azure-cli
-  visiblename: azure-cli
-  version: 2.90.0
-  origversion: 2.90.0-1
-  status: outdated
-  summary: Command-line tools for Microsoft Azure
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: azure-cli
-  binname: azure-cli
-  visiblename: azure-cli
-  version: 2.90.0
-  origversion: 2.90.0-1
-  status: outdated
-  summary: Command-line tools for Microsoft Azure
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: azure-cli
-  binname: azure-cli
-  visiblename: azure-cli
-  version: 2.90.0
-  origversion: 2.90.0-1
-  status: outdated
-  summary: Command-line tools for Microsoft Azure
-  licenses:
-    - MIT
 - repo: nix_stable_24_05
   srcname: azure-cli
   visiblename: azure-cli
@@ -515,24 +498,6 @@
     - ulrik.strid@outlook.com
   licenses:
     - MIT
-- repo: pardus_21
-  subrepo: main
-  srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
-  visiblename: azure-cli
-  version: 2.18.0
-  origversion: 2.18.0-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - bluca@debian.org
-  categories:
-    - misc
 - repo: nix_stable_26_05
   srcname: azure-cli
   visiblename: azure-cli
@@ -544,12 +509,23 @@
     - katexochen0@gmail.com
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: azure-cli
   visiblename: azure-cli
   version: 2.91.0
   origversion: null
   status: outdated
+  summary: Next generation multi-platform command line experience for Azure
+  maintainers:
+    - katexochen0@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: azure-cli
+  visiblename: azure-cli
+  version: 2.94.1
+  origversion: null
+  status: newest
   summary: Next generation multi-platform command line experience for Azure
   maintainers:
     - katexochen0@gmail.com
@@ -585,18 +561,6 @@
   visiblename: azure-cli
   version: 2.17.1
   origversion: 2.17.1-150100.6.11.2
-  status: legacy
-  summary: Microsoft Azure CLI 2.0
-  licenses:
-    - MIT
-  categories:
-    - System/Management
-- repo: opensuse_leap_15_6
-  subrepo: main/oss
-  srcname: azure-cli
-  visiblename: azure-cli
-  version: 2.36.0
-  origversion: 2.36.0-150200.9.3.2
   status: legacy
   summary: Microsoft Azure CLI 2.0
   licenses:
@@ -663,31 +627,50 @@
     - MIT
   categories:
     - System/Management
+- repo: opensuse_leap_15_6
+  subrepo: main/oss
+  srcname: azure-cli
+  visiblename: azure-cli
+  version: 2.36.0
+  origversion: 2.36.0-150200.9.3.2
+  status: legacy
+  summary: Microsoft Azure CLI 2.0
+  licenses:
+    - MIT
+  categories:
+    - System/Management
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: azure-cli
   binnames:
     - azure-cli
   visiblename: azure-cli
-  version: 2.92.0
-  origversion: 2.92.0-1.1
+  version: 2.94.0
+  origversion: 2.94.0-1.1
   status: outdated
   summary: Microsoft Azure CLI 2.0
   licenses:
     - MIT
   categories:
     - System/Management
-- repo: parabola
-  subrepo: extra
+- repo: pardus_21
+  subrepo: main
   srcname: azure-cli
-  binname: azure-cli
+  binnames:
+    - azure-cli
+    - python3-azure-cli
+    - python3-azure-cli-core
+    - python3-azure-cli-telemetry
+    - python3-azure-cli-testsdk
   visiblename: azure-cli
-  version: 2.90.0
-  origversion: 2.90.0-1
+  version: 2.18.0
+  origversion: 2.18.0-2
   status: outdated
-  summary: Command-line tools for Microsoft Azure
-  licenses:
-    - MIT
+  maintainers:
+    - team+python@tracker.debian.org
+    - bluca@debian.org
+  categories:
+    - misc
 - repo: parrot
   subrepo: parrot/main
   srcname: azure-cli
@@ -764,7 +747,7 @@
   srcname: azure-cli
   binname: azure-cli
   visiblename: azure-cli
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   summary: Microsoft Azure Command-Line Tools
@@ -826,7 +809,7 @@
   subrepo: main
   binname: azure-cli
   visiblename: azure-cli
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   licenses:
@@ -835,30 +818,14 @@
   srcname: azure-cli
   binname: azure-cli
   visiblename: azure-cli
-  version: 2.93.0
+  version: 2.94.1
   origversion: null
   status: newest
   summary: Microsoft's command-line tool for managing Azure cloud resources
   maintainers:
     - gouranga.das.khulna@gmail.com
-- repo: ubuntu_20_04
-  subrepo: focal/universe
-  srcname: azure-cli
-  binnames:
-    - azure-cli
-    - python3-azure-cli
-    - python3-azure-cli-core
-    - python3-azure-cli-telemetry
-    - python3-azure-cli-testsdk
-  visiblename: azure-cli
-  version: 2.0.81
-  origversion: 2.0.81+ds-4
-  status: outdated
-  maintainers:
-    - python-modules-team@lists.alioth.debian.org
-    - bluca@debian.org
   categories:
-    - universe/misc
+    - Cloud
 - repo: ubuntu_20_04
   subrepo: focal-updates/universe
   srcname: azure-cli
@@ -874,6 +841,24 @@
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
+    - bluca@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_20_04
+  subrepo: focal/universe
+  srcname: azure-cli
+  binnames:
+    - azure-cli
+    - python3-azure-cli
+    - python3-azure-cli-core
+    - python3-azure-cli-telemetry
+    - python3-azure-cli-testsdk
+  visiblename: azure-cli
+  version: 2.0.81
+  origversion: 2.0.81+ds-4
+  status: outdated
+  maintainers:
+    - python-modules-team@lists.alioth.debian.org
     - bluca@debian.org
   categories:
     - universe/misc
