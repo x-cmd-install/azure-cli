@@ -47,22 +47,22 @@ x install azure-cli
 
 ## 流行度
 
-- **Star**: 4,686 · **Fork**: 3,561 · **开放 issue**: 18,725 · **贡献者**: 4,160
+- **Star**: 4,686 · **Fork**: 3,562 · **开放 issue**: 18,725 · **贡献者**: 4,164
 
 ## 累计统计
 
-- **发布数**: 214 · **已合并 PR**: 12679 · **开放 PR**: 450 · **已关闭 issue**: 15292 · **开放 issue**: 3433 · **提交数**: 14132
+- **发布数**: 214 · **已合并 PR**: 12679 · **开放 PR**: 464 · **已关闭 issue**: 15292 · **开放 issue**: 3433 · **提交数**: 14132
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 74 | 43 | 16 | 12 | 131 |
-| last60d | 2026-10-31 | 4 | 173 | 70 | 38 | 35 | 328 |
-| 90d | 2026-10-01 | 5 | 253 | 88 | 63 | 53 | 450 |
-| last180d | 2026-07-03 | 9 | 446 | 137 | 140 | 114 | 700 |
-| 360d | 2026-01-04 | 15 | 903 | 217 | 299 | 250 | 1198 |
-| last720d | 2025-01-09 | 31 | 1738 | 283 | 744 | 663 | 1744 |
+| 30d | 2026-12-01 | 1 | 71 | 57 | 15 | 12 | 130 |
+| last60d | 2026-11-01 | 4 | 173 | 84 | 38 | 35 | 327 |
+| 90d | 2026-10-02 | 5 | 251 | 101 | 63 | 52 | 449 |
+| last180d | 2026-07-04 | 9 | 446 | 151 | 140 | 114 | 698 |
+| 360d | 2026-01-05 | 15 | 901 | 231 | 298 | 248 | 1196 |
+| last720d | 2025-01-10 | 31 | 1736 | 297 | 744 | 662 | 1743 |
 
 ## Release 资产
 
@@ -75,20 +75,6 @@ x install azure-cli
 | [azure-cli-2.94.1-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.msi) | 67.9 MiB | `other` |
 | [azure-cli-2.94.1-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.zip) | 88.7 MiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/azure-cli) 上共有 **60** 个发行版报告此项目。**8** 个 ✅ 已是最新上游版本，**43** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.91.0` | ⚠️ outdated |
-| Debian 14 | `2.91.0` | ⚠️ outdated |
-| Debian 13 | `2.74.0` | ⚠️ outdated |
-| Arch | `2.90.0` | ⚠️ outdated |
-| Fedora rawhide | `2.94.0` | ⚠️ outdated |
-| Nix unstable | `2.94.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.94.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 azure-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `azure-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -98,4 +84,4 @@ azure-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:26:58Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:29:48Z._

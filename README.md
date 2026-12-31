@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,686 · **Forks**: 3,561 · **Open issues**: 18,725 · **Contributors**: 4,160
+- **Stars**: 4,686 · **Forks**: 3,562 · **Open issues**: 18,725 · **Contributors**: 4,164
 
 ## Totals (cumulative)
 
-- **Releases**: 214 · **Merged PRs**: 12679 · **Open PRs**: 450 · **Closed issues**: 15292 · **Open issues**: 3433 · **Commits**: 14132
+- **Releases**: 214 · **Merged PRs**: 12679 · **Open PRs**: 464 · **Closed issues**: 15292 · **Open issues**: 3433 · **Commits**: 14132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 74 | 43 | 16 | 12 | 131 |
-| last60d | 2026-10-31 | 4 | 173 | 70 | 38 | 35 | 328 |
-| 90d | 2026-10-01 | 5 | 253 | 88 | 63 | 53 | 450 |
-| last180d | 2026-07-03 | 9 | 446 | 137 | 140 | 114 | 700 |
-| 360d | 2026-01-04 | 15 | 903 | 217 | 299 | 250 | 1198 |
-| last720d | 2025-01-09 | 31 | 1738 | 283 | 744 | 663 | 1744 |
+| 30d | 2026-12-01 | 1 | 71 | 57 | 15 | 12 | 130 |
+| last60d | 2026-11-01 | 4 | 173 | 84 | 38 | 35 | 327 |
+| 90d | 2026-10-02 | 5 | 251 | 101 | 63 | 52 | 449 |
+| last180d | 2026-07-04 | 9 | 446 | 151 | 140 | 114 | 698 |
+| 360d | 2026-01-05 | 15 | 901 | 231 | 298 | 248 | 1196 |
+| last720d | 2025-01-10 | 31 | 1736 | 297 | 744 | 662 | 1743 |
 
 ## Release assets
 
@@ -75,20 +75,6 @@ Lowest-scoring checks:
 | [azure-cli-2.94.1-x64.msi](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.msi) | 67.9 MiB | `other` |
 | [azure-cli-2.94.1-x64.zip](https://github.com/Azure/azure-cli/releases/download/azure-cli-2.94.1/azure-cli-2.94.1-x64.zip) | 88.7 MiB | `other` |
 
-## Distribution status
-
-Reported by **60** distros on [repology.org](https://repology.org/project/azure-cli). **8** are ✅ on the latest upstream release, **43** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.91.0` | ⚠️ outdated |
-| Debian 14 | `2.91.0` | ⚠️ outdated |
-| Debian 13 | `2.74.0` | ⚠️ outdated |
-| Arch | `2.90.0` | ⚠️ outdated |
-| Fedora rawhide | `2.94.0` | ⚠️ outdated |
-| Nix unstable | `2.94.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.94.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for azure-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `azure-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +84,4 @@ Install metadata for azure-cli lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:26:57Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:47Z._
